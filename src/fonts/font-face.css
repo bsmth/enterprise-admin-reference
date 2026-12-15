@@ -1,8 +1,25 @@
 @font-face {
-  font-family: "Mozilla Text Light";
-  /* Use a relative path to the local font file in `url()`. */
+  font-family: "Mozilla Text";
   src: url("./MozillaText-Light.woff2") format("woff2");
-  font-weight: normal;
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mozilla Text";
+  src:
+    url("./MozillaText-Regular.woff2") format("woff2"),
+    url("./MozillaText-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mozilla Headline";
+  src: url("./MozillaHeadline-SemiBold.woff2") format("woff2");
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }

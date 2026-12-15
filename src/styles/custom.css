@@ -12,7 +12,29 @@
   --sl-content-pad-x: 1rem;
   --sl-main-pad: 0 0 4vh 0;
   --sl-menu-button-size: 2rem;
-  /* --sl-font: "Mozilla Text Light", sans-serif; */
+  --sl-font: "Mozilla Text";
+}
+
+body {
+  font-size-adjust: from-font;
+}
+
+.site-title,
+main :is(h1, h2, h3, h4, h5, h6) {
+  font-family: "Mozilla Headline", var(--sl-font), var(--sl-font-system);
+  font-size-adjust: from-font;
+}
+
+@media (max-width: 32rem) {
+  :root {
+    --sl-nav-pad-x: 1rem;
+  }
+
+  .site-title {
+    white-space: normal;
+    font-size: 1rem;
+    line-height: var(--sl-line-height-headings);
+  }
 }
 
 .card {
